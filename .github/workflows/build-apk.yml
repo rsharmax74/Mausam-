@@ -166,5 +166,3 @@ jobs:
         with:
           name: MausamCalendar-apk
           path: app/app/build/outputs/apk/debug/app-debug.apk
-          name: MausamCalendar-apk
-          path: app/app/build/outputs/apk/debug/app-debug.apk
